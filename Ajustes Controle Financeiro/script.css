@@ -1,0 +1,111 @@
+:root {
+    --primary-color: #4b6cb7;
+    --income-color: #2ecc71;
+    --expense-color: #e74c3c;
+    --bg-color: #f4f7f6;
+    --text-color: #2d3436;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--text-color);
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    margin: 30px auto;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    margin-bottom: 25px;
+}
+
+.inc-exp-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: var(--white);
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card.plus p { color: var(--income-color); font-weight: 600; }
+.card.minus p { color: var(--expense-color); font-weight: 600; }
+
+.transacoes li {
+    background-color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+/* Bordas laterais para diferenciar tipos [cite: 37, 155] */
+.transacoes li.positivo { border-left: 6px solid var(--income-color); }
+.transacoes li.negativo { border-left: 6px solid var(--expense-color); }
+
+.delete-btn {
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    color: #dfe6e9;
+    font-size: 18px;
+}
+
+.transacoes li:hover .delete-btn { color: var(--expense-color); }
+
+.form-container {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.form-group { display: flex; gap: 10px; }
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #eee;
+    border-radius: 10px;
+    outline: none;
+}
+
+.btn {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
